@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>ASIR Solutions - Soporte</title>
+</head>
+<body>
+
+    <header>
+        <h1>Soporte técnico</h1>
+        <nav>
+            <a href="p10.html">Inicio</a> |
+            <a href="servicios.html">Servicios</a> |
+            <a href="soporte.html">Soporte</a> |
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <h2>Registrar una incidencia</h2>
+
+        <form>
+
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" name="nombre" required>
+            <br><br>
+
+            <label for="correo">Correo electrónico:</label>
+            <input type="email" id="correo" name="correo" required>
+            <br><br>
+
+            <label for="tipo">Tipo de incidencia:</label>
+            <select id="tipo" name="tipo" required>
+                <option value="">Seleccionar</option>
+                <option value="hardware">Hardware</option>
+                <option value="software">Software</option>
+                <option value="red">Redes</option>
+                <option value="seguridad">Seguridad</option>
+                <option value="otros">Otros</option>
+            </select>
+            <br><br>
+
+            <p>Síntomas de la incidencia:</p>
+
+            <input type="checkbox" id="lentitud"
+                   name="sintomas" value="lentitud">
+            <label for="lentitud">Equipo lento</label>
+            <br>
+
+            <input type="checkbox" id="conexion"
+                   name="sintomas" value="conexion">
+            <label for="conexion">Problemas de conexión</label>
+            <br>
+
+            <input type="checkbox" id="arranque"
+                   name="sintomas" value="arranque">
+            <label for="arranque">El equipo no enciende</label>
+            <br>
+
+            <input type="checkbox" id="errores"
+                   name="sintomas" value="errores">
+            <label for="errores">Mensajes de error</label>
+            <br><br>
+
+            <label for="descripcion">Descripción del problema:</label>
+            <br>
+
+            <textarea id="descripcion" name="descripcion"
+                      rows="5" cols="40" required></textarea>
+            <br><br>
+
+            <button type="submit">Enviar solicitud</button>
+            <button type="reset">Limpiar formulario</button>
+
+        </form>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>ASIR Solutions - 2026</p>
+    </footer>
+
+</body>
+</html>
